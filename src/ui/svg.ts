@@ -49,11 +49,6 @@ export function starRow(x: number, cy: number, R: number, filled: number, gap: n
   return out;
 }
 
-/** Width taken by `starRow` for the same R and gap. */
-export function starRowWidth(R: number, gap: number): number {
-  return 5 * 2 * R + 4 * gap;
-}
-
 /** Width of monospace text (JetBrains Mono / Menlo advance is 0.6 em). Counts code points. */
 export function monoWidth(text: string, size: number): number {
   return Math.ceil(Array.from(text).length * size * 0.6);

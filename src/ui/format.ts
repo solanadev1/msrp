@@ -96,13 +96,6 @@ export function dateTime(ms: number | null | undefined): string {
   return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()] ?? ""} ${d.getUTCFullYear()} ${pad2(d.getUTCHours())}:${pad2(d.getUTCMinutes())} UTC`;
 }
 
-/** "14 Oct 2026". */
-export function dateLong(ms: number | null | undefined): string {
-  if (!isNum(ms)) return UNKNOWN;
-  const d = new Date(ms);
-  return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()] ?? ""} ${d.getUTCFullYear()}`;
-}
-
 /** "14 Oct" (badge). */
 export function dateShort(ms: number | null | undefined): string {
   if (!isNum(ms)) return UNKNOWN;
@@ -166,12 +159,6 @@ export function dayTime(ms: number | null | undefined): string {
 export function seconds(ms: number | null | undefined): string {
   if (!isNum(ms)) return UNKNOWN;
   return `${Math.round(ms / 100) / 10}s`;
-}
-
-/** "a, b and c". */
-export function joinAnd(parts: string[]): string {
-  if (parts.length <= 1) return parts.join("");
-  return `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
 
 /** Compact duration for minutes: "<1m", "4m", "2.5h", "6d". */

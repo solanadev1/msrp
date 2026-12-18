@@ -14,13 +14,6 @@ export const METAPLEX_METADATA_PROGRAM = "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt5
 
 export const WSOL_MINT = "So11111111111111111111111111111111111111112";
 
-/** Quote / stable coins that are never "the coin" in a swap. */
-export const QUOTE_MINTS: ReadonlySet<string> = new Set([
-  WSOL_MINT,
-  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", // USDC
-  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB", // USDT
-]);
-
 /**
  * Pool authorities that own DEX / launchpad vaults (verified with findProgramAddress). They are
  * plain system-owned addresses (people send them SOL), so only this list tells them apart from a
